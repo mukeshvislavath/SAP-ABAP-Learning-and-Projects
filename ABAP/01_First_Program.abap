@@ -1,7 +1,4 @@
-REPORT z_first_program.
-
-* My first ABAP program
-* Purpose: Display a simple welcome message
-
-WRITE: 'Hello, SAP ABAP!'.
-WRITE: / 'My first step towards becoming an ABAP Developer.'.
+Welcome to SAP ABAP!
+My name is Mukesh.
+I am learning ABAP programming.
+My goal is to become an SAP ABAP Developer.
