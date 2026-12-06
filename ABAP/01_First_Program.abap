@@ -1,4 +1,9 @@
-Welcome to SAP ABAP!
-My name is Mukesh.
-I am learning ABAP programming.
-My goal is to become an SAP ABAP Developer.
+REPORT z_first_program.
+
+* My first ABAP program
+* Purpose: Display my introduction
+
+WRITE: 'Welcome to SAP ABAP!'.
+WRITE: / 'My name is Mukesh.'.
+WRITE: / 'I am learning ABAP programming.'.
+WRITE: / 'My goal is to become an SAP ABAP Developer.'.
